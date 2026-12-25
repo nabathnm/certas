@@ -1,0 +1,18 @@
+{
+  "name": "@certamen/server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch-path=src src/main.ts",
+    "dev:sim": "node --watch-path=src src/main.ts --simulator",
+    "start": "node src/main.ts"
+  },
+  "dependencies": {
+    "@certamen/shared": "*",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6"
+  }
+}

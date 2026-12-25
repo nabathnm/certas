@@ -1,0 +1,6 @@
+* text=auto
+*.dll binary
+*.lib binary
+*.node binary
+*.png binary
+*.jpg binary

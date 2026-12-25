@@ -1,0 +1,14 @@
+{
+  "name": "@certamen/desktop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:sim": "electron . --simulator"
+  },
+  "devDependencies": {
+    "electron": "^41.0.3"
+  }
+}

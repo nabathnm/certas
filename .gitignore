@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.log
+*.tsbuildinfo
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# Data lokal: foto pengunjung, PIN, antrean unggah. Jangan pernah di-commit.
+data/
+.env
+
+# Hasil build addon. Biner siap pakai ada di native/canon-addon/prebuilt.
+native/canon-addon/build/
+
+# Proyek pihak ketiga (Photona, GPL-3.0), hanya bahan bacaan lokal.
+reference/
